@@ -28,3 +28,4 @@ temp.get_reading()
 
 print("----------------------------")
 print("Zian da goat")
+print("Wazahhhhhhhhh")
